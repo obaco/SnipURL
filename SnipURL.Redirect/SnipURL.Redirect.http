@@ -1,0 +1,6 @@
+@SnipURL.Redirect_HostAddress = http://localhost:5231
+
+GET {{SnipURL.Redirect_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SnipURL.Client/SnipURL.Client.csproj" />
+  <Project Path="SnipURL.Data/SnipURL.Data.csproj" />
+  <Project Path="SnipURL.Redirect/SnipURL.Redirect.csproj" />
+</Solution>
